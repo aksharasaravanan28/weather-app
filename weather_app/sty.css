@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background: lightcyan;
+  text-align: center;
+  margin: 0;
+}
+
+.container {
+  margin-top: 50px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+input {
+  width: 200px;
+}
+
+button {
+  margin-left: 10px;
+  background-color: deepskyblue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#weatherCard {
+  margin: 30px auto ;
+  background-color: white;
+  padding: 20px;
+  width: 250px;
+}
+
+
